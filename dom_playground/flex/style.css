@@ -1,0 +1,44 @@
+body{
+    background: linear-gradient(to top right,#e2fafe43,#e879f9,#caf264);
+    font-family: 'Inter', sans-serif;
+}
+.appContainer{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    align-items: center;
+    padding-top: 60px;
+   
+
+}
+
+.hotel-list {
+  container-type: inline-size;
+  width: min(100% - 3rem, 900px);
+  margin-inline: auto;
+  display: grid;
+  gap: 2rem;
+}
+
+.hotel-listing {
+  border: 8px dotted rgb(255, 119, 0);
+  display: flex;
+  gap: 1.5rem;
+}
+
+.hotel-listing > * {
+  outline: 2px solid rgb(123, 0, 255);
+  flex-shrink: 1;
+  flex-grow: 1;
+}
+
+.hotel-info {
+  flex-shrink: 1;
+  flex-grow: 1;
+  flex-basis: 20ch;
+}
+
+.hotel-meta {
+  flex-shrink: 0;
+  flex-basis: 12ch;
+}

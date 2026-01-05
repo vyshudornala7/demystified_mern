@@ -1,0 +1,54 @@
+/* Page styling */
+body {
+    font-family:  sans-serif;
+    background-color: #5b707a;
+    padding: 30px;
+}
+
+
+.noteInput {
+    padding: 8px;
+    width: 220px;
+    border: 1px solid #ba9e9e;
+    border-radius: 4px;
+}
+
+.addBtn {
+    background-color: #a08c45;
+}
+
+
+.notesList {
+    margin-top: 20px;
+    padding-left: 1;
+}
+
+.notesList li {
+    background-color: rgb(56, 110, 160);
+    padding: 5px 9px;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion-content {
+    display: none;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.accordion-header {
+    padding: 10px;
+    background-color: #eee;
+    cursor: pointer;
+    border: 1px solid #ccc;
+}
+
+.accordion-header.active + .accordion-content {
+    display: block;
+}
+
+
+

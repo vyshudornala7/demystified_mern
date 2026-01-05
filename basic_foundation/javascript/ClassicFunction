@@ -1,0 +1,19 @@
+// Function are heart of javascript
+// classic Function / Normal Function
+function add(numOne,numTwo){ // parametrs // Scope: add
+    let numTHree = numOne + numTwo; // 5+6
+    return numThree;
+}
+
+function minusTwo(num){
+    let deductedNumber = num - 2;
+    return deductedNumber;
+}
+
+let numOne = 5;
+let numTwo = 6;
+let sumOfTwoNums = add(numOne, numTwo) // arguments 5, 6
+
+let result = minusTwo(sumOfTwoNums)
+
+console.log(result);
